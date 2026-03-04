@@ -1,0 +1,22 @@
+{
+    "name": "express_prisma_mysql_mvc",
+    "version": "1.0.0",
+    "description": "MVC - Model View Controller - architecture pattern",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "dev": "nodemon app.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "@prisma/client": "^6.19.2",
+        "express": "^5.2.1",
+        "nodemon": "^3.1.14",
+        "prisma": "^6.19.2",
+        "swagger-jsdoc": "^6.2.8",
+        "swagger-ui-express": "^5.0.1"
+    }
+}
